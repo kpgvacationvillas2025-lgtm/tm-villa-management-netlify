@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tm-villa-management-koh-phangan.netlify.app/sitemap.xml
